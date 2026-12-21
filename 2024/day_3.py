@@ -3,7 +3,7 @@ import re
 import pandas as pd
 
 
-t = open("input3.txt")
+t = open("inputs/input3.txt")
 text = t.read()
 # this was the main issue ye bastard
 text = text.replace("\n", "")

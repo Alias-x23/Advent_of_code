@@ -1,7 +1,7 @@
 import pandas as pd
 
 
-df = pd.read_csv("input2.txt", header=None, names=["col1"])
+df = pd.read_csv("inputs/input2.txt", header=None, names=["col1"])
 
 
 def reactor_check(cell):

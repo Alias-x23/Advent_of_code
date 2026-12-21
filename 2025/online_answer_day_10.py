@@ -33,8 +33,8 @@ def solve_single(coeffs: list[tuple[int, ...]], goal: tuple[int, ...]) -> int:
 def solve(raw: str):
     score = 0
     lines = raw.splitlines()
-    # for I, L in enumerate(lines, 1):
-    for I, L in enumerate([lines[143]], 1):
+    for I, L in enumerate(lines, 1):
+    # for I, L in enumerate([lines[143]], 1):
         _, *coeffs, goal = L.split()
         goal = tuple(int(i) for i in goal[1:-1].split(","))
         coeffs = [[int(i) for i in r[1:-1].split(",")] for r in coeffs]

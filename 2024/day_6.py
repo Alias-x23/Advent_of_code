@@ -1,5 +1,5 @@
 
-t = open("input6.txt")
+t = open("inputs/input6.txt")
 text = t.read()
 map_plot1 = text.split("\n")
 
