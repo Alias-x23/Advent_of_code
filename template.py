@@ -18,10 +18,13 @@ def part_2(data):
 
 
 def main():
-    data = read_input()
+    test_data = """""".split("\n")
+    real_data = read_input().split("\n")
+    data_list = [test_data, real_data]
 
-    part_1(data)
-    part_2(data)
+    for data in data_list:
+        part_1(data=data)
+        part_2(data=data)
 
 
 if __name__ == '__main__':

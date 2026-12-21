@@ -1,5 +1,5 @@
 
-t = open("input5.txt")
+t = open("inputs/input5.txt")
 text = t.read()
 text_list = text.split("\n\n")
 

@@ -1,7 +1,7 @@
 import pandas as pd
 
 
-df = pd.read_csv("input_1.txt", header=None, delimiter="   ", names=["col1", "col2"])
+df = pd.read_csv("inputs/input_1.txt", header=None, delimiter="   ", names=["col1", "col2"])
 
 for col in df.columns:
     temp_list = sorted(df[col].to_list())
